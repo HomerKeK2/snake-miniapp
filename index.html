@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Snake Game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>🐍 Snake Game</h2>
+    <p id="user"></p>
+
+    <canvas id="game" width="300" height="300"></canvas>
+
+    <p>Очки: <span id="score">0</span></p>
+    <button onclick="restart()">🔄 Заново</button>
+
+    <script src="game.js"></script>
+</body>
+</html>

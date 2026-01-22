@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+    padding: 10px;
+    background: #0f172a;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+canvas {
+    background: #020617;
+    border: 2px solid #38bdf8;
+    margin: 10px auto;
+    display: block;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: black;
+    font-size: 16px;
+}
